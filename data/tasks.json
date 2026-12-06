@@ -1,0 +1,26 @@
+[
+  {
+    "userId": 1,
+    "id": 1,
+    "title": "JavaScript практикалық жұмыс",
+    "completed": false
+  },
+  {
+    "userId": 1,
+    "id": 2,
+    "title": "English Grammar",
+    "completed": true
+  },
+  {
+    "userId": 1,
+    "id": 3,
+    "title": "Cisco тапсырмасы",
+    "completed": false
+  },
+  {
+    "userId": 1,
+    "id": 4,
+    "title": "REST API технологиясын зерттеу",
+    "completed": true
+  }
+]
